@@ -1,7 +1,7 @@
 # WorkBuddy 账号提取器
 
 前言：做这个的初衷是因为WorkBuddy积分不够用用接码但是不好转移登录凭证给登录器使用所以写了这个软件
-可以搭配 [wb接入DSH插件](https://github.com/dingminhua/dsh-connect-workbuddy)使用
+可以搭配[wb接入DSH插件](https://github.com/dingminhua/dsh-connect-workbuddy)使用
 
 
 从本机 WorkBuddy 桌面客户端的本地凭据里取出已登录账号的 `access_token`，并支持联网体检、续期、网页登录定位账号。

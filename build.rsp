@@ -1,0 +1,21 @@
+/nologo
+/target:winexe
+/platform:anycpu
+/optimize+
+/nowarn:168,169
+/win32icon:assets\app.ico
+/out:bin\WbExtract.exe
+/r:System.dll
+/r:System.Core.dll
+/r:System.Web.Extensions.dll
+/r:System.Windows.Forms.dll
+/r:System.Drawing.dll
+"D:\DSH\work zone\wb-exe\src\EnvFix.cs"
+"D:\DSH\work zone\wb-exe\src\Extractor.cs"
+"D:\DSH\work zone\wb-exe\src\Gcm.cs"
+"D:\DSH\work zone\wb-exe\src\Gui.cs"
+"D:\DSH\work zone\wb-exe\src\KeyProvider.cs"
+"D:\DSH\work zone\wb-exe\src\Program.cs"
+"D:\DSH\work zone\wb-exe\src\Ui.cs"
+"D:\DSH\work zone\wb-exe\src\Verifier.cs"
+"D:\DSH\work zone\wb-exe\src\WebLogin.cs"

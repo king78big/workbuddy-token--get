@@ -1,0 +1,25 @@
+# 编译产物
+bin/
+obj/
+dist/
+*.exe
+*.pdb
+*.zip
+
+# 本机凭据与导出（绝不允许进仓库）
+*.info
+workbuddy-accounts-*.json
+wl-out.txt
+wl-err.txt
+out.txt
+err.txt
+
+# 编辑器
+.vs/
+.vscode/
+.idea/
+*.user
+
+# 测试临时
+_release/
+_e2e_*/

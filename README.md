@@ -1,6 +1,6 @@
 # WorkBuddy 账号提取器
 
-前言：做这个的初衷是因为WorkBuddy积分不够用用接码但是不好转移登录凭证给登录器使用所以写了这个软件
+前言：做这个的初衷是因为WorkBuddy积分不够用 用接码但是不好转移登录凭证给登录器使用所以写了这个软件
 可以搭配[wb接入DSH插件](https://github.com/dingminhua/dsh-connect-workbuddy)使用
 我还写了个网页版账号注入器一部分代码也来自于[wb接入DSH插件](https://github.com/dingminhua/dsh-connect-workbuddy)如果有人有兴趣可能考虑公开
 
